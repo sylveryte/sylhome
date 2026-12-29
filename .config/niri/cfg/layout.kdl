@@ -1,7 +1,7 @@
     layout {
       focus-ring {
         width 2
-        active-gradient from="#80c8ff" to="#ab23ff" angle=80
+        active-gradient from="#80c8ff" to="#3F7D62" angle=80
 
       }
         gaps 4 // Gap between windows

@@ -1,3 +1,4 @@
+
     window-rule {
         geometry-corner-radius 5 // Set every window radius to 20
         clip-to-geometry true

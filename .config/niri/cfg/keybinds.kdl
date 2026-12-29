@@ -12,13 +12,14 @@ binds {
     Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
 
     // --- Noctalia ---
-    Mod+Shift+Return                    hotkey-overlay-title="Open Wallpaper Selector: noctalia wallpaper toggle" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
     Mod+E                               hotkey-overlay-title="Open Control Center: noctalia controlCenter" { spawn-sh "noctalia msg panel-toggle control-center"; }
-    Mod+O                               hotkey-overlay-title="Open Control Center: noctalia controlCenter" { spawn-sh "noctalia msg bar-toggle"; }
-    Mod+A                               hotkey-overlay-title="Open Control Center: noctalia controlCenter" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+    Mod+O                               hotkey-overlay-title="Toggle bar" { spawn-sh "noctalia msg bar-toggle"; }
+    Mod+V                               hotkey-overlay-title="Toggle clipboard" { spawn-sh "noctalia msg panel-toggle clipboard"; }
+    Print                               hotkey-overlay-title="Screenshot region" { spawn-sh "noctalia msg screenshot-region"; }
+    Mod+A                               hotkey-overlay-title="Wallpaper" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
     Mod+Shift+S                         hotkey-overlay-title="Open Settings: noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
-    Mod+D                     hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+ALT+L                           hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg session lock"; }
+    Mod+D                               hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+Shift+L                           hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg session lock"; }
     Mod+Shift+Q                         hotkey-overlay-title="Session Menu: noctalia sessionMenu" { spawn-sh "noctalia msg panel-toggle session"; }
 
     // Please set the text editor of your choice.
@@ -142,7 +143,7 @@ binds {
     // ─── Modes ───
     Mod+T                               { toggle-window-floating; }
     Mod+F                               { maximize-column; }
-    Mod+S                         { fullscreen-window; }
+    Mod+S                               { fullscreen-window; }
     Mod+W                               { toggle-column-tabbed-display; }
     Mod+M                               { maximize-window-to-edges; }
 
@@ -160,7 +161,6 @@ binds {
     CTRL+ALT+Delete                     { quit; } // Also quits Niri
     Mod+Shift+M                         { power-off-monitors; } // Turn off screens (useful for OLED or privacy)
     Mod+G                               repeat=false { toggle-overview; }
-    Print { spawn "~/sylveryte/dotfiles/tools/screentools.sh" "sattyshot" ; }
     Mod+N              { focus-workspace-down; }
     Mod+P              { focus-workspace-up; }
     Mod+Shift+N         { move-column-to-workspace-down; }
