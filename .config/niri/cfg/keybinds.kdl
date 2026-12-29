@@ -17,6 +17,7 @@ binds {
     Mod+V                               hotkey-overlay-title="Toggle clipboard" { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Print                               hotkey-overlay-title="Screenshot region" { spawn-sh "noctalia msg screenshot-region"; }
     Mod+A                               hotkey-overlay-title="Wallpaper" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+    Mod+X                               hotkey-overlay-title="Wallpaper" { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+Shift+S                         hotkey-overlay-title="Open Settings: noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
     Mod+D                               hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+Shift+L                           hotkey-overlay-title="Lock Screen: noctalia lock" { spawn-sh "noctalia msg session lock"; }

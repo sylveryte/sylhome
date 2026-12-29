@@ -16,6 +16,12 @@ widget_order = []
 
     [desktop_widgets.widget]
 
+[keybinds]
+down = [ "Down", "Ctrl+n", "Ctrl+j" ]
+up = [ "Up", "Ctrl+p", "Ctrl+k" ]
+left = [ "Left", "Ctrl+h" ]
+right = [ "Right", "Ctrl+l" ]
+
 [lockscreen]
 fingerprint = false
 

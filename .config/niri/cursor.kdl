@@ -1,0 +1,9 @@
+// Managed by the Noctalia cursor plugin - edits here are overwritten.
+cursor {
+    xcursor-theme "nier-cursors-bin"
+    xcursor-size 28
+}
+environment {
+    XCURSOR_THEME "nier-cursors-bin"
+    XCURSOR_SIZE "28"
+}
