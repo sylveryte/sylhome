@@ -1,0 +1,13 @@
+# Managed by `lific init` / `lific service install`.
+[Unit]
+Description=Lific issue tracker
+After=network.target
+
+[Service]
+ExecStart=/home/sylveryte/trisha/lific-linux-x86_64 start --config /home/sylveryte/.config/lific/lific.toml
+WorkingDirectory=/home/sylveryte/.config/lific
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
