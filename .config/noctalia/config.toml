@@ -1,34 +1,70 @@
-config_version = 20
-
 [bar.default]
 background_opacity = 0.8099999818950891
+center = []
+end = [ "clock", "date", "group:g1", "group:g4", "tray", "temp", "battery", "notifications", "session" ]
 margin_ends = 1
+start = [ "workspaces", "active_window" ]
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "bluetooth", "network", "volume", "brightness" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = true
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g4"
+    members = [ "settings", "widget", "color_picker", "bar", "wallhaven", "clipboard" ]
+    opacity = 1.0
+    padding = 6.0
 
 [desktop_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = []
+widget_order = [ "desktop-widget-0000000000000001" ]
 
     [desktop_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
 
-    [desktop_widgets.widget]
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 224.0
+    box_width = 480.0
+    cx = 1008.0
+    cy = 672.0
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        background_opacity = 0.0
 
 [keybinds]
 down = [ "Down", "Ctrl+n", "Ctrl+j" ]
-up = [ "Up", "Ctrl+p", "Ctrl+k" ]
 left = [ "Left", "Ctrl+h" ]
 right = [ "Right", "Ctrl+l" ]
+up = [ "Up", "Ctrl+p", "Ctrl+k" ]
 
 [lockscreen]
 fingerprint = false
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -64,12 +100,38 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 304.0
+    box_width = 864.0
+    cx = 592.0
+    cy = 224.0
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        format = "{:%d-%m %A %H:%M}"
+
+[plugins]
+enabled = [
+    "vn1k/cursor",
+    "noctalia/wallpaper_depth",
+    "raycursive/niri-displays",
+    "noctalia/timer",
+    "alexander/screen-toolkit",
+    "noctalia/wallhaven"
+]
+
 [shell]
-polkit_agent = true
+font_family = "Cantarell"
 niri_overview_close_on_launch_enabled = true
 niri_overview_type_to_launch_enabled = true
-offline_mode = true
+offline_mode = false
 panel_anchor_bar = "default"
+polkit_agent = true
 screen_time_enabled = true
 show_close_buttons = false
 
@@ -81,20 +143,59 @@ show_close_buttons = false
     transparency_mode = "glass"
 
 [theme]
-builtin = "Noctalia"
-community_palette = "Rose Pine Alt"
-mode = "dark"
-source = "community"
+builtin = "Nord"
+community_palette = "Tomorrow"
+mode = "light"
+source = "builtin"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "ghostty", "luciole" ]
 
 [wallpaper.default]
-path = "/home/sylveryte/Pictures/wally/wallhaven-2yxp16.jpg"
+path = "/home/sylveryte/Pictures/Wallpaper/373348.jpg"
 
 [wallpaper.last]
-path = "/home/sylveryte/Pictures/wally/wallhaven-2yxp16.jpg"
+path = "/home/sylveryte/Pictures/Wallpaper/373348.jpg"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/sylveryte/Pictures/wally/wallhaven-2yxp16.jpg"
+path = "/home/sylveryte/Pictures/Wallpaper/373348.jpg"
+
+[widget.bar]
+type = "noctalia/timer:bar"
+
+[widget.battery]
+display_mode = "graphic"
+scale = 1.1
+
+[widget.brightness]
+peek = true
+
+[widget.cat]
+type = "noctalia/bongocat:cat"
+
+[widget.clock]
+font_weight = 600
+format = "{:%H:%M}"
+scale = 1.25
+
+[widget.sysmon]
+label_show_units = false
+scale = 0.75
+show_glyph = false
+
+[widget.temp]
+visualization = "none"
+
+[widget.volume]
+hide_label_when_muted = true
+mute_color = "primary_container"
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.widget]
+type = "alexander/screen-toolkit:widget"
+
+[widget.workspaces]
+show_labels = false
