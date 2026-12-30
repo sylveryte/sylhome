@@ -26,6 +26,20 @@
         open-floating true
     }
 
+    // if you use steam you will probably like these
+    window-rule {
+        match app-id="librewolf"
+        default-column-width {}
+    }
+    window-rule {
+        match app-id="waterfox"
+        default-column-width {}
+    }
+    window-rule {
+        match app-id="luciole"
+        default-column-width { proportion 1.0; }
+    }
+
     window-rule {
        match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
        default-floating-position x=10 y=10 relative-to="bottom-right"
