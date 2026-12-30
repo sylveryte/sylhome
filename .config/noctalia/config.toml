@@ -1,3 +1,6 @@
+[include]
+files = ["actions/"]
+
 [bar.default]
 background_opacity = 0.8099999818950891
 center = []

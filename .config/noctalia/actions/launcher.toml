@@ -1,0 +1,23 @@
+[shell.launcher.dmenu.entry.desktop_edit]
+label = "Desktop Edit"
+prefix = "act"
+global = true
+glyph = "edit"
+command = "echo 'Desktop Edit'"
+exec = "noctalia msg desktop-widgets-toggle-edit"
+
+[shell.launcher.dmenu.entry.dark_mode]
+label = "Toggle Dark Mode"
+prefix = "act"
+global = true
+glyph = "moon"
+command = "echo 'Toggle Dark Mode'"
+exec = "noctalia msg theme-mode-toggle"
+
+[shell.launcher.dmenu.entry.settings]
+label = "Open Settings"
+prefix = "act"
+global = true
+glyph = "settings"
+command = "echo 'Open Settings'"
+exec = "noctalia settings"
