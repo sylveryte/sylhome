@@ -20,4 +20,4 @@ prefix = "act"
 global = true
 glyph = "settings"
 command = "echo 'Open Settings'"
-exec = "noctalia settings"
+exec = "noctalia msg settings-open"
