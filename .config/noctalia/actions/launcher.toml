@@ -8,7 +8,7 @@ exec = "noctalia msg desktop-widgets-toggle-edit"
 
 [shell.launcher.dmenu.entry.dark_mode]
 label = "Toggle Dark Mode"
-prefix = "act"
+prefix = "pand"
 global = true
 glyph = "moon"
 command = "echo 'Toggle Dark Mode'"
@@ -16,7 +16,7 @@ exec = "noctalia msg theme-mode-toggle"
 
 [shell.launcher.dmenu.entry.settings]
 label = "Open Settings"
-prefix = "act"
+prefix = "pans"
 global = true
 glyph = "settings"
 command = "echo 'Open Settings'"
